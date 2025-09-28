@@ -43,4 +43,7 @@ logs
 
 # Local development
 .cache/
-.parcel-cache/
+.parcel-cache/-e 
+# Environment files
+*.env
+*.env.*
