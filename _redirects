@@ -1,0 +1,11 @@
+# Netlify redirects file for Taste the Diaspora TO
+
+# Redirect old paths (if any)
+/book  https://tastethediasporato.simplybook.me/v2/  302
+/booking  https://tastethediasporato.simplybook.me/v2/  302
+
+# Handle SPA routing (if needed in future)
+# /*  /index.html  200
+
+# Force HTTPS
+# http://tastethediasporato.netlify.app/*  https://tastethediasporato.netlify.app/:splat  301!
